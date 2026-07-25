@@ -213,10 +213,24 @@ Results may vary depending on the software environment, preprocessing pipeline, 
 If you use this implementation in your research, please cite the original paper.
 
 ```bibtex
-@article{kanavos2024facemask,
-  title={Real-Time Detection of Face Mask Usage Using Convolutional Neural Networks},
-  author={Kanavos, Athanasios and Papadimitriou, Orestis and Al-Hussaeni, Khalil and Maragoudakis, Manolis and Karamitsos, Ioannis},
-  year={2024}
+@article{DBLP:journals/computers/KanavosPAMK24,
+  author       = {Athanasios Kanavos and
+                  Orestis Papadimitriou and
+                  Khalil Al{-}Hussaeni and
+                  Manolis Maragoudakis and
+                  Ioannis Karamitsos},
+  title        = {Real-Time Detection of Face Mask Usage Using Convolutional Neural
+                  Networks},
+  journal      = {Comput.},
+  volume       = {13},
+  number       = {7},
+  pages        = {182},
+  year         = {2024},
+  url          = {https://doi.org/10.3390/computers13070182},
+  doi          = {10.3390/COMPUTERS13070182},
+  timestamp    = {Thu, 22 Aug 2024 20:24:46 +0200},
+  biburl       = {https://dblp.org/rec/journals/computers/KanavosPAMK24.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 ```
 
